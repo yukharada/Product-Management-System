@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-data-jdbc",
+    "version": "3.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jdbc",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-jdbc",
+          "version": {
+            "requires": "3.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-data-jdbc-3.4.0.jar",
+          "url": "spring-boot-starter-data-jdbc-3.4.0.jar",
+          "size": 4746,
+          "sha512": "1bae2ffa40e5f2e38aa2f23b9904a3a2ad091f358f9a033f951b0e6defe3a9c1d2953e4f0e6743c8d4d048c2c77ca38cae3584922f2368fe6263577cd249f6ed",
+          "sha256": "71e22036ffe4bb1424d0dbc9c02a35145c7abae5150034956fdbafc606d473d6",
+          "sha1": "df42eca3490fa00dea074fae08aceb0946dc35a5",
+          "md5": "d549bcff1212f2265ce0c49d8ae712bc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jdbc",
+          "version": {
+            "requires": "3.4.0"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-jdbc",
+          "version": {
+            "requires": "3.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-data-jdbc-3.4.0.jar",
+          "url": "spring-boot-starter-data-jdbc-3.4.0.jar",
+          "size": 4746,
+          "sha512": "1bae2ffa40e5f2e38aa2f23b9904a3a2ad091f358f9a033f951b0e6defe3a9c1d2953e4f0e6743c8d4d048c2c77ca38cae3584922f2368fe6263577cd249f6ed",
+          "sha256": "71e22036ffe4bb1424d0dbc9c02a35145c7abae5150034956fdbafc606d473d6",
+          "sha1": "df42eca3490fa00dea074fae08aceb0946dc35a5",
+          "md5": "d549bcff1212f2265ce0c49d8ae712bc"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-data-jdbc-3.4.0-javadoc.jar",
+          "url": "spring-boot-starter-data-jdbc-3.4.0-javadoc.jar",
+          "size": 4746,
+          "sha512": "1bae2ffa40e5f2e38aa2f23b9904a3a2ad091f358f9a033f951b0e6defe3a9c1d2953e4f0e6743c8d4d048c2c77ca38cae3584922f2368fe6263577cd249f6ed",
+          "sha256": "71e22036ffe4bb1424d0dbc9c02a35145c7abae5150034956fdbafc606d473d6",
+          "sha1": "df42eca3490fa00dea074fae08aceb0946dc35a5",
+          "md5": "d549bcff1212f2265ce0c49d8ae712bc"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-data-jdbc-3.4.0-sources.jar",
+          "url": "spring-boot-starter-data-jdbc-3.4.0-sources.jar",
+          "size": 4746,
+          "sha512": "1bae2ffa40e5f2e38aa2f23b9904a3a2ad091f358f9a033f951b0e6defe3a9c1d2953e4f0e6743c8d4d048c2c77ca38cae3584922f2368fe6263577cd249f6ed",
+          "sha256": "71e22036ffe4bb1424d0dbc9c02a35145c7abae5150034956fdbafc606d473d6",
+          "sha1": "df42eca3490fa00dea074fae08aceb0946dc35a5",
+          "md5": "d549bcff1212f2265ce0c49d8ae712bc"
+        }
+      ]
+    }
+  ]
+}
