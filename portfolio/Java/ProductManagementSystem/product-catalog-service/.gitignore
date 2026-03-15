@@ -1,0 +1,22 @@
+# Gradle
+.gradle
+build/
+
+# IntelliJ
+.idea
+*.iml
+
+# macOS
+.DS_Store
+
+# logs
+*.log
+
+# environment
+.env
+
+# docker
+docker-data/
+
+# test
+coverage/
